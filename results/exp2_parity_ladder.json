@@ -1,0 +1,107 @@
+{
+ "accuracies": {
+  "xor": {
+   "raw-linear": [
+    0.476,
+    0.672,
+    0.48
+   ],
+   "mlp": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "linear": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "entropic": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "intensity": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "parity3": {
+   "raw-linear": [
+    0.312,
+    0.404,
+    0.632
+   ],
+   "mlp": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "linear": [
+    0.464,
+    0.54,
+    0.496
+   ],
+   "entropic": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "intensity": [
+    1.0,
+    1.0,
+    0.996
+   ],
+   "entropic-noref": [
+    0.5,
+    0.508,
+    0.52
+   ]
+  }
+ },
+ "means": {
+  "xor": {
+   "raw-linear": 0.5426666666666667,
+   "mlp": 1.0,
+   "linear": 1.0,
+   "entropic": 1.0,
+   "intensity": 1.0
+  },
+  "parity3": {
+   "raw-linear": 0.4493333333333333,
+   "mlp": 1.0,
+   "linear": 0.5,
+   "entropic": 1.0,
+   "intensity": 0.9986666666666667,
+   "entropic-noref": 0.5093333333333333
+  }
+ },
+ "verdict": {
+  "R1": true,
+  "R2": true,
+  "R2_kill": false,
+  "R3": true,
+  "R3_kill": false,
+  "R4": true,
+  "R4_kill": false,
+  "R5": true,
+  "R6": true,
+  "R7": true
+ },
+ "config": {
+  "A": 1.5,
+  "jitter": 0.15,
+  "ntr": 500,
+  "nte": 250,
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "alpha": 5.0,
+  "kappa": 5.0,
+  "steps": 2000,
+  "N": 768
+ }
+}

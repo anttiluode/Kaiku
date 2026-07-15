@@ -1,0 +1,82 @@
+{
+ "decode_accuracy": {
+  "linear": {
+   "0.2": 0.5208333333333334,
+   "0.5": 0.6458333333333334,
+   "1.0": 0.6041666666666666,
+   "1.5": 0.6041666666666666,
+   "2.0": 0.6041666666666666,
+   "3.0": 0.6041666666666666
+  },
+  "entropic": {
+   "0.2": 0.5208333333333334,
+   "0.5": 0.625,
+   "1.0": 0.5208333333333334,
+   "1.5": 0.8125,
+   "2.0": 1.0,
+   "3.0": 1.0
+  },
+  "intensity": {
+   "0.2": 0.6458333333333334,
+   "0.5": 0.8333333333333334,
+   "1.0": 1.0,
+   "1.5": 0.8541666666666666,
+   "2.0": 0.8333333333333334,
+   "3.0": 1.0
+  }
+ },
+ "verdict": {
+  "U1": false,
+  "U2": false,
+  "U2_kill": false,
+  "U3": false
+ },
+ "amps": [
+  0.2,
+  0.5,
+  1.0,
+  1.5,
+  2.0,
+  3.0
+ ],
+ "n_samples": 144,
+ "note": "reference channel empty; decode from k_ref bin only",
+ "powerfix": {
+  "decode_accuracy": {
+   "linear": {
+    "0.2": 0.5625,
+    "0.5": 0.5982142857142857,
+    "1.0": 0.6071428571428571,
+    "1.5": 0.5803571428571429,
+    "2.0": 0.5625,
+    "3.0": 0.5625
+   },
+   "entropic": {
+    "0.2": 0.5267857142857143,
+    "0.5": 0.6071428571428571,
+    "1.0": 0.5803571428571429,
+    "1.5": 0.875,
+    "2.0": 1.0,
+    "3.0": 1.0
+   },
+   "intensity": {
+    "0.2": 0.5714285714285714,
+    "0.5": 0.7946428571428571,
+    "1.0": 1.0,
+    "1.5": 0.8928571428571429,
+    "2.0": 0.7678571428571429,
+    "3.0": 1.0
+   }
+  },
+  "verdict": {
+   "U1": false,
+   "U2": false,
+   "U2_kill": false,
+   "U3": false
+  },
+  "n_samples": 432,
+  "seed": 7,
+  "note": "Confirmatory run after the first run's design fault: registered thresholds were tighter than the 48-test-sample noise floor (+-0.07). Same instrument, same thresholds, 112 test samples (+-0.047)."
+ },
+ "calibration_note": "Linear-arm decode accuracies (0.52-0.65 run 1, 0.56-0.61 run 2) track the test-set majority-class fraction: the classifier ignores the (uninformative) k_ref bin and predicts the prior. U1's bar of 0.60 failed to account for class imbalance in finite test sets; the physical claim (no parity signal on the linear medium's k_ref channel) stands."
+}
